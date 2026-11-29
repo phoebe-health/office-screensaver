@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-11-29T01:17:48.377Z",
+  "updatedAt": "2026-11-29T01:32:44.237Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2214380738955,
-    "tokensToday": 3345866310,
-    "costTodayUsd": 3399.14
+    "tokensAllTime": 2215153235702,
+    "tokensToday": 4118363057,
+    "costTodayUsd": 4181.8
   },
   "rate": {
-    "tokensPerSecond": 1184260.8,
-    "usdPerSecond": 1.20266,
-    "inputTokensPerSecond": 1179660.9,
-    "outputTokensPerSecond": 4599.9
+    "tokensPerSecond": 858329.7,
+    "usdPerSecond": 0.869624,
+    "inputTokensPerSecond": 855506.2,
+    "outputTokensPerSecond": 2823.6
   },
   "series": [
-    {
-      "time": 1795878991,
-      "value": 2243005.1
-    },
     {
       "time": 1795879893,
       "value": 1490765.5
@@ -172,38 +168,42 @@
     {
       "time": 1795915068,
       "value": 1184260.8
+    },
+    {
+      "time": 1795915964,
+      "value": 858329.7
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6.1-terra",
-      "label": "Other models",
-      "tokensPerSecond": 825590.7,
-      "share": 0.6971
-    },
-    {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 265503.1,
-      "share": 0.2242
+      "tokensPerSecond": 442647.8,
+      "share": 0.5157
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "label": "Other models",
+      "tokensPerSecond": 359448.9,
+      "share": 0.4188
     },
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 80270.7,
-      "share": 0.0678
-    },
-    {
-      "model": "gemini-3.8-live",
-      "label": "Other models",
-      "tokensPerSecond": 7685.1,
-      "share": 0.0065
+      "tokensPerSecond": 44748.9,
+      "share": 0.0521
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 5211.3,
-      "share": 0.0044
+      "tokensPerSecond": 6493.3,
+      "share": 0.0076
+    },
+    {
+      "model": "gemini-3.8-live",
+      "label": "Other models",
+      "tokensPerSecond": 4990.8,
+      "share": 0.0058
     }
   ]
 }
