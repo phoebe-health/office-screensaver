@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-11-29T00:07:53.995Z",
+  "updatedAt": "2026-11-29T00:40:16.427Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2211820121384,
-    "tokensToday": 785248739,
-    "costTodayUsd": 797.56
+    "tokensAllTime": 2212244044769,
+    "tokensToday": 1209172124,
+    "costTodayUsd": 1229.06
   },
   "rate": {
-    "tokensPerSecond": 872498.6,
-    "usdPerSecond": 0.886179,
-    "inputTokensPerSecond": 869078.5,
-    "outputTokensPerSecond": 3420.1
+    "tokensPerSecond": 471026,
+    "usdPerSecond": 0.479448,
+    "inputTokensPerSecond": 468920.4,
+    "outputTokensPerSecond": 2105.6
   },
   "series": [
-    {
-      "time": 1795875364,
-      "value": 2626270.4
-    },
     {
       "time": 1795876282,
       "value": 888227.7
@@ -172,38 +168,48 @@
     {
       "time": 1795910873,
       "value": 872498.6
+    },
+    {
+      "time": 1795912816,
+      "value": 471026
     }
   ],
   "byModel": [
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 536104.5,
-      "share": 0.6144
+      "tokensPerSecond": 256962.3,
+      "share": 0.5455
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 286692.4,
-      "share": 0.3286
-    },
-    {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 31459.7,
-      "share": 0.0361
+      "tokensPerSecond": 130763.6,
+      "share": 0.2776
     },
     {
       "model": "gemini-3.8-live",
       "label": "Other models",
-      "tokensPerSecond": 11501.8,
-      "share": 0.0132
+      "tokensPerSecond": 48934,
+      "share": 0.1039
+    },
+    {
+      "model": "gpt-6-luna",
+      "label": "Other models",
+      "tokensPerSecond": 32387.4,
+      "share": 0.0688
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 6740.1,
-      "share": 0.0077
+      "tokensPerSecond": 1855,
+      "share": 0.0039
+    },
+    {
+      "model": "claude-sonnet-5",
+      "label": "Other models",
+      "tokensPerSecond": 123.8,
+      "share": 0.0003
     }
   ]
 }
