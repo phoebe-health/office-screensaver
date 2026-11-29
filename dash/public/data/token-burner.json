@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-11-29T04:46:29.649Z",
+  "updatedAt": "2026-11-29T05:03:11.079Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2219585275962,
-    "tokensToday": 8550403317,
-    "costTodayUsd": 8678.9
+    "tokensAllTime": 2219737484201,
+    "tokensToday": 8702611556,
+    "costTodayUsd": 8834.08
   },
   "rate": {
-    "tokensPerSecond": 88819.8,
-    "usdPerSecond": 0.090985,
-    "inputTokensPerSecond": 88278.6,
-    "outputTokensPerSecond": 541.2
+    "tokensPerSecond": 169120.3,
+    "usdPerSecond": 0.172424,
+    "inputTokensPerSecond": 168294.2,
+    "outputTokensPerSecond": 826
   },
   "series": [
-    {
-      "time": 1795891587,
-      "value": 762717.3
-    },
     {
       "time": 1795892551,
       "value": 640866.5
@@ -172,38 +168,48 @@
     {
       "time": 1795927589,
       "value": 88819.8
+    },
+    {
+      "time": 1795928591,
+      "value": 169120.3
     }
   ],
   "byModel": [
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 41946,
-      "share": 0.4723
+      "tokensPerSecond": 108967.1,
+      "share": 0.6443
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 21124.9,
-      "share": 0.2378
+      "tokensPerSecond": 33933.5,
+      "share": 0.2006
     },
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 20890.6,
-      "share": 0.2352
+      "tokensPerSecond": 22544.2,
+      "share": 0.1333
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 4855.6,
-      "share": 0.0547
+      "tokensPerSecond": 3555.2,
+      "share": 0.021
     },
     {
       "model": "gemini-3.8-live",
       "label": "Other models",
-      "tokensPerSecond": 2.7,
-      "share": 0
+      "tokensPerSecond": 75.5,
+      "share": 0.0004
+    },
+    {
+      "model": "claude-opus-4-8",
+      "label": "Other models",
+      "tokensPerSecond": 44.7,
+      "share": 0.0003
     }
   ]
 }
