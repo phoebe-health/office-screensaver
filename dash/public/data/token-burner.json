@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-03T23:46:59.454Z",
+  "updatedAt": "2026-12-04T00:08:45.879Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2669761163948,
-    "tokensToday": 51234904228,
-    "costTodayUsd": 52076.38
+    "tokensAllTime": 2669960898296,
+    "tokensToday": 199734348,
+    "costTodayUsd": 204.61
   },
   "rate": {
-    "tokensPerSecond": 183457.9,
-    "usdPerSecond": 0.188381,
-    "inputTokensPerSecond": 182227.1,
-    "outputTokensPerSecond": 1230.8
+    "tokensPerSecond": 221927.1,
+    "usdPerSecond": 0.227342,
+    "inputTokensPerSecond": 220573.4,
+    "outputTokensPerSecond": 1353.7
   },
   "series": [
-    {
-      "time": 1796306660,
-      "value": 2205838.5
-    },
     {
       "time": 1796307845,
       "value": 3964737.1
@@ -172,38 +168,48 @@
     {
       "time": 1796341619,
       "value": 183457.9
+    },
+    {
+      "time": 1796342925,
+      "value": 221927.1
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 96120.1,
-      "share": 0.5239
-    },
-    {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 63101.5,
-      "share": 0.344
+      "tokensPerSecond": 99564.7,
+      "share": 0.4486
+    },
+    {
+      "model": "gpt-6-luna",
+      "label": "Other models",
+      "tokensPerSecond": 92209,
+      "share": 0.4155
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 18666.8,
-      "share": 0.1017
+      "tokensPerSecond": 23174.1,
+      "share": 0.1044
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 5023.7,
-      "share": 0.0274
+      "tokensPerSecond": 6889.7,
+      "share": 0.031
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 545.7,
-      "share": 0.003
+      "tokensPerSecond": 88.2,
+      "share": 0.0004
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 1.3,
+      "share": 0
     }
   ]
 }
