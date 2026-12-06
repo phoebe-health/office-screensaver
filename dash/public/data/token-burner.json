@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-06T12:46:30.491Z",
+  "updatedAt": "2026-12-06T13:02:54.486Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2697846647983,
-    "tokensToday": 2435470973,
-    "costTodayUsd": 2497.26
+    "tokensAllTime": 2697945111905,
+    "tokensToday": 2533934895,
+    "costTodayUsd": 2598.08
   },
   "rate": {
-    "tokensPerSecond": 55416.9,
-    "usdPerSecond": 0.056777,
-    "inputTokensPerSecond": 55076.8,
-    "outputTokensPerSecond": 340.1
+    "tokensPerSecond": 109404.4,
+    "usdPerSecond": 0.112025,
+    "inputTokensPerSecond": 108749.1,
+    "outputTokensPerSecond": 655.3
   },
   "series": [
-    {
-      "time": 1796526220,
-      "value": 71113.8
-    },
     {
       "time": 1796527194,
       "value": 77418.7
@@ -172,38 +168,48 @@
     {
       "time": 1796561190,
       "value": 55416.9
+    },
+    {
+      "time": 1796562174,
+      "value": 109404.4
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 26379,
-      "share": 0.476
+      "tokensPerSecond": 52189.1,
+      "share": 0.477
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 19074.1,
-      "share": 0.3442
+      "tokensPerSecond": 49736.5,
+      "share": 0.4546
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 5102.8,
-      "share": 0.0921
+      "tokensPerSecond": 4889.9,
+      "share": 0.0447
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 4768.1,
-      "share": 0.086
+      "tokensPerSecond": 2472.7,
+      "share": 0.0226
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 87.4,
+      "share": 0.0008
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 92.9,
-      "share": 0.0017
+      "tokensPerSecond": 28.8,
+      "share": 0.0003
     }
   ]
 }
