@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-08T10:46:22.480Z",
+  "updatedAt": "2026-12-08T11:02:48.455Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2718882554002,
-    "tokensToday": 2137085012,
-    "costTodayUsd": 2196.04
+    "tokensAllTime": 2718920745336,
+    "tokensToday": 2175276346,
+    "costTodayUsd": 2235.27
   },
   "rate": {
-    "tokensPerSecond": 14787.5,
-    "usdPerSecond": 0.015208,
-    "inputTokensPerSecond": 14682.5,
-    "outputTokensPerSecond": 105
+    "tokensPerSecond": 42434.8,
+    "usdPerSecond": 0.043594,
+    "inputTokensPerSecond": 42145,
+    "outputTokensPerSecond": 289.8
   },
   "series": [
-    {
-      "time": 1796691806,
-      "value": 173729.5
-    },
     {
       "time": 1796692720,
       "value": 281158.5
@@ -172,38 +168,42 @@
     {
       "time": 1796726782,
       "value": 14787.5
+    },
+    {
+      "time": 1796727768,
+      "value": 42434.8
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 6941.7,
-      "share": 0.4694
-    },
-    {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 5977.7,
-      "share": 0.4042
+      "tokensPerSecond": 20324.1,
+      "share": 0.4789
     },
     {
-      "model": "gpt-6.1-terra",
+      "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 1237.4,
-      "share": 0.0837
+      "tokensPerSecond": 18454.5,
+      "share": 0.4349
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 583.6,
-      "share": 0.0395
+      "tokensPerSecond": 3077.5,
+      "share": 0.0725
     },
     {
-      "model": "claude-sonnet-5",
+      "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 47.2,
-      "share": 0.0032
+      "tokensPerSecond": 577.3,
+      "share": 0.0136
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 1.4,
+      "share": 0
     }
   ]
 }
