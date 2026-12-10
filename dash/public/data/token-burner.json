@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-10T21:46:48.276Z",
+  "updatedAt": "2026-12-10T22:03:27.606Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2756695085779,
-    "tokensToday": 10820311322,
-    "costTodayUsd": 11010.15
+    "tokensAllTime": 2756920778006,
+    "tokensToday": 11046003549,
+    "costTodayUsd": 11239.3
   },
   "rate": {
-    "tokensPerSecond": 252661.8,
-    "usdPerSecond": 0.256431,
-    "inputTokensPerSecond": 251719.5,
-    "outputTokensPerSecond": 942.2
+    "tokensPerSecond": 250769.1,
+    "usdPerSecond": 0.254613,
+    "inputTokensPerSecond": 249808.1,
+    "outputTokensPerSecond": 961
   },
   "series": [
-    {
-      "time": 1796903210,
-      "value": 29005
-    },
     {
       "time": 1796904285,
       "value": 115824.2
@@ -172,38 +168,42 @@
     {
       "time": 1796939208,
       "value": 252661.8
+    },
+    {
+      "time": 1796940207,
+      "value": 250769.1
     }
   ],
   "byModel": [
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 152985,
-      "share": 0.6055
-    },
-    {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 62776.7,
-      "share": 0.2485
+      "tokensPerSecond": 153778.4,
+      "share": 0.6132
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 32746.9,
-      "share": 0.1296
+      "tokensPerSecond": 43824.9,
+      "share": 0.1748
+    },
+    {
+      "model": "gpt-6-luna",
+      "label": "Other models",
+      "tokensPerSecond": 39077.6,
+      "share": 0.1558
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 4062.5,
-      "share": 0.0161
+      "tokensPerSecond": 13258.3,
+      "share": 0.0529
     },
     {
-      "model": "claude-sonnet-5",
+      "model": "claude-haiku-5-5",
       "label": "Other models",
-      "tokensPerSecond": 90.7,
-      "share": 0.0004
+      "tokensPerSecond": 829.9,
+      "share": 0.0033
     }
   ]
 }
