@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-12T10:31:51.447Z",
+  "updatedAt": "2026-12-12T10:46:27.981Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2774118741743,
-    "tokensToday": 2405664911,
-    "costTodayUsd": 2461.49
+    "tokensAllTime": 2774125260208,
+    "tokensToday": 2412183376,
+    "costTodayUsd": 2468.16
   },
   "rate": {
-    "tokensPerSecond": 16600,
-    "usdPerSecond": 0.01719,
-    "inputTokensPerSecond": 16452.7,
-    "outputTokensPerSecond": 147.4
+    "tokensPerSecond": 7242.7,
+    "usdPerSecond": 0.007414,
+    "inputTokensPerSecond": 7199.9,
+    "outputTokensPerSecond": 42.8
   },
   "series": [
-    {
-      "time": 1797034115,
-      "value": 327950.1
-    },
     {
       "time": 1797036137,
       "value": 127587.2
@@ -172,26 +168,30 @@
     {
       "time": 1797071511,
       "value": 16600
+    },
+    {
+      "time": 1797072387,
+      "value": 7242.7
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 12840.8,
-      "share": 0.7735
-    },
-    {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 3020.5,
-      "share": 0.182
+      "tokensPerSecond": 5562.1,
+      "share": 0.768
+    },
+    {
+      "model": "gpt-6-luna",
+      "label": "Other models",
+      "tokensPerSecond": 1049.3,
+      "share": 0.1449
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 738.8,
-      "share": 0.0445
+      "tokensPerSecond": 631.3,
+      "share": 0.0872
     }
   ]
 }
