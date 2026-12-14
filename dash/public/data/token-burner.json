@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-14T01:27:31.649Z",
+  "updatedAt": "2026-12-14T01:43:49.466Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2787274553416,
-    "tokensToday": 464750711,
-    "costTodayUsd": 475.14
+    "tokensAllTime": 2787321335457,
+    "tokensToday": 511532752,
+    "costTodayUsd": 522.61
   },
   "rate": {
-    "tokensPerSecond": 92547.6,
-    "usdPerSecond": 0.094436,
-    "inputTokensPerSecond": 92090.5,
-    "outputTokensPerSecond": 457.1
+    "tokensPerSecond": 51980,
+    "usdPerSecond": 0.052748,
+    "inputTokensPerSecond": 51788.1,
+    "outputTokensPerSecond": 192
   },
   "series": [
-    {
-      "time": 1797174192,
-      "value": 177384
-    },
     {
       "time": 1797175087,
       "value": 234726
@@ -172,44 +168,36 @@
     {
       "time": 1797211651,
       "value": 92547.6
+    },
+    {
+      "time": 1797212629,
+      "value": 51980
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6.1-terra",
-      "label": "Other models",
-      "tokensPerSecond": 46594.6,
-      "share": 0.5035
-    },
-    {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 21830.3,
-      "share": 0.2359
+      "tokensPerSecond": 22013.7,
+      "share": 0.4235
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "label": "Other models",
+      "tokensPerSecond": 20561.8,
+      "share": 0.3956
     },
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 20719.3,
-      "share": 0.2239
+      "tokensPerSecond": 8463.9,
+      "share": 0.1628
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 3357.4,
-      "share": 0.0363
-    },
-    {
-      "model": "claude-sonnet-5",
-      "label": "Other models",
-      "tokensPerSecond": 35.9,
-      "share": 0.0004
-    },
-    {
-      "model": "claude-sonnet-4-6",
-      "label": "Memory · Claude Sonnet 4.6",
-      "tokensPerSecond": 10.2,
-      "share": 0.0001
+      "tokensPerSecond": 940.7,
+      "share": 0.0181
     }
   ]
 }
