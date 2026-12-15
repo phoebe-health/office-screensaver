@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-15T23:19:10.023Z",
+  "updatedAt": "2026-12-15T23:32:04.316Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2816262106242,
-    "tokensToday": 14502391247,
-    "costTodayUsd": 14768.78
+    "tokensAllTime": 2816413018055,
+    "tokensToday": 14653303060,
+    "costTodayUsd": 14922
   },
   "rate": {
-    "tokensPerSecond": 242499.7,
-    "usdPerSecond": 0.246823,
-    "inputTokensPerSecond": 241462.1,
-    "outputTokensPerSecond": 1037.6
+    "tokensPerSecond": 167679.8,
+    "usdPerSecond": 0.17025,
+    "inputTokensPerSecond": 167037.3,
+    "outputTokensPerSecond": 642.5
   },
   "series": [
-    {
-      "time": 1797341652,
-      "value": 178223.4
-    },
     {
       "time": 1797342385,
       "value": 191541.9
@@ -172,50 +168,42 @@
     {
       "time": 1797376750,
       "value": 242499.7
+    },
+    {
+      "time": 1797377524,
+      "value": 167679.8
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6.1-terra",
-      "label": "Other models",
-      "tokensPerSecond": 87679.2,
-      "share": 0.3616
-    },
-    {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 78255.9,
-      "share": 0.3227
+      "tokensPerSecond": 59714.4,
+      "share": 0.3561
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "label": "Other models",
+      "tokensPerSecond": 51694.8,
+      "share": 0.3083
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 72548.8,
-      "share": 0.2992
+      "tokensPerSecond": 51293.7,
+      "share": 0.3059
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 3872.7,
-      "share": 0.016
+      "tokensPerSecond": 4976.1,
+      "share": 0.0297
     },
     {
-      "model": "claude-sonnet-4-6",
-      "label": "Memory · Claude Sonnet 4.6",
-      "tokensPerSecond": 63.8,
-      "share": 0.0003
-    },
-    {
-      "model": "claude-sonnet-5",
+      "model": "claude-haiku-5-5",
       "label": "Other models",
-      "tokensPerSecond": 56.9,
-      "share": 0.0002
-    },
-    {
-      "model": "us.anthropic.claude-sonnet-4-6",
-      "label": "Other models",
-      "tokensPerSecond": 22.4,
-      "share": 0.0001
+      "tokensPerSecond": 0.7,
+      "share": 0
     }
   ]
 }
