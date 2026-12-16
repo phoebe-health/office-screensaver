@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-16T18:46:17.195Z",
+  "updatedAt": "2026-12-16T19:02:05.660Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2827604295186,
-    "tokensToday": 11043102627,
-    "costTodayUsd": 11251.09
+    "tokensAllTime": 2827873242834,
+    "tokensToday": 11312050275,
+    "costTodayUsd": 11524.16
   },
   "rate": {
-    "tokensPerSecond": 305867.8,
-    "usdPerSecond": 0.310253,
-    "inputTokensPerSecond": 304771.6,
-    "outputTokensPerSecond": 1096.2
+    "tokensPerSecond": 298830.7,
+    "usdPerSecond": 0.30341,
+    "inputTokensPerSecond": 297685.8,
+    "outputTokensPerSecond": 1144.9
   },
   "series": [
-    {
-      "time": 1797411784,
-      "value": 43956.5
-    },
     {
       "time": 1797412648,
       "value": 92661.9
@@ -172,38 +168,48 @@
     {
       "time": 1797446777,
       "value": 305867.8
+    },
+    {
+      "time": 1797447725,
+      "value": 298830.7
     }
   ],
   "byModel": [
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 129099.1,
-      "share": 0.4221
+      "tokensPerSecond": 133267.7,
+      "share": 0.446
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 101497.5,
-      "share": 0.3318
+      "tokensPerSecond": 91952.9,
+      "share": 0.3077
     },
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 72819.4,
-      "share": 0.2381
+      "tokensPerSecond": 66580.1,
+      "share": 0.2228
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 2410.8,
-      "share": 0.0079
+      "tokensPerSecond": 6138,
+      "share": 0.0205
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 831.5,
+      "share": 0.0028
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 41,
-      "share": 0.0001
+      "tokensPerSecond": 60.6,
+      "share": 0.0002
     }
   ]
 }
