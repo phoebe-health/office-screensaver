@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-16T13:31:27.031Z",
+  "updatedAt": "2026-12-16T13:46:28.211Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2820594345758,
-    "tokensToday": 4033153199,
-    "costTodayUsd": 4123.9
+    "tokensAllTime": 2820806451003,
+    "tokensToday": 4245258444,
+    "costTodayUsd": 4339.72
   },
   "rate": {
-    "tokensPerSecond": 205417.4,
-    "usdPerSecond": 0.208588,
-    "inputTokensPerSecond": 204624.8,
-    "outputTokensPerSecond": 792.7
+    "tokensPerSecond": 235672.5,
+    "usdPerSecond": 0.239798,
+    "inputTokensPerSecond": 234651,
+    "outputTokensPerSecond": 1021.5
   },
   "series": [
-    {
-      "time": 1797392771,
-      "value": 48101.2
-    },
     {
       "time": 1797393767,
       "value": 66623.9
@@ -172,38 +168,48 @@
     {
       "time": 1797427887,
       "value": 205417.4
+    },
+    {
+      "time": 1797428788,
+      "value": 235672.5
     }
   ],
   "byModel": [
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 79234.1,
-      "share": 0.3857
-    },
-    {
-      "model": "gpt-6-luna",
-      "label": "Other models",
-      "tokensPerSecond": 66283,
-      "share": 0.3227
+      "tokensPerSecond": 83420.4,
+      "share": 0.354
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 58979.5,
-      "share": 0.2871
+      "tokensPerSecond": 77428.8,
+      "share": 0.3285
+    },
+    {
+      "model": "gpt-6-luna",
+      "label": "Other models",
+      "tokensPerSecond": 72171.2,
+      "share": 0.3062
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 877.2,
-      "share": 0.0043
+      "tokensPerSecond": 2602.6,
+      "share": 0.011
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 43.6,
+      "tokensPerSecond": 42,
       "share": 0.0002
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "label": "Memory · Claude Sonnet 4.6",
+      "tokensPerSecond": 7.6,
+      "share": 0
     }
   ]
 }
