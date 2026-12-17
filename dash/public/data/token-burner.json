@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-17T17:16:17.586Z",
+  "updatedAt": "2026-12-17T17:31:45.575Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2842873505636,
-    "tokensToday": 9461996761,
-    "costTodayUsd": 9664.43
+    "tokensAllTime": 2843168566983,
+    "tokensToday": 9757058108,
+    "costTodayUsd": 9964.21
   },
   "rate": {
-    "tokensPerSecond": 563881.9,
-    "usdPerSecond": 0.574109,
-    "inputTokensPerSecond": 561325.2,
-    "outputTokensPerSecond": 2556.7
+    "tokensPerSecond": 327845.9,
+    "usdPerSecond": 0.333086,
+    "inputTokensPerSecond": 326559,
+    "outputTokensPerSecond": 1287
   },
   "series": [
-    {
-      "time": 1797492703,
-      "value": 54859.8
-    },
     {
       "time": 1797493575,
       "value": 15213.6
@@ -172,44 +168,54 @@
     {
       "time": 1797527777,
       "value": 563881.9
+    },
+    {
+      "time": 1797528705,
+      "value": 327845.9
     }
   ],
   "byModel": [
     {
+      "model": "gpt-5.6-terra",
+      "label": "Other models",
+      "tokensPerSecond": 124552.2,
+      "share": 0.3799
+    },
+    {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 226674.6,
-      "share": 0.402
+      "tokensPerSecond": 123602.9,
+      "share": 0.377
     },
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 182754.1,
-      "share": 0.3241
-    },
-    {
-      "model": "gpt-5.6-terra",
-      "label": "Other models",
-      "tokensPerSecond": 147705.5,
-      "share": 0.2619
+      "tokensPerSecond": 74998.1,
+      "share": 0.2288
     },
     {
       "model": "claude-opus-5-5",
       "label": "Other models",
-      "tokensPerSecond": 6377.2,
-      "share": 0.0113
+      "tokensPerSecond": 4329.5,
+      "share": 0.0132
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 364.9,
-      "share": 0.0006
+      "tokensPerSecond": 305,
+      "share": 0.0009
     },
     {
-      "model": "claude-haiku-5-5",
+      "model": "baseten/moonshotai/Kimi-K3.1-Pro",
       "label": "Other models",
-      "tokensPerSecond": 5.7,
-      "share": 0
+      "tokensPerSecond": 35.2,
+      "share": 0.0001
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "label": "Memory · Claude Sonnet 4.6",
+      "tokensPerSecond": 23.1,
+      "share": 0.0001
     }
   ]
 }
