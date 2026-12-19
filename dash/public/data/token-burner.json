@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-19T07:02:31.970Z",
+  "updatedAt": "2026-12-19T07:16:47.286Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 2920566071342,
-    "tokensToday": 8790176678,
-    "costTodayUsd": 9073.92
+    "tokensAllTime": 2920796438539,
+    "tokensToday": 9020543875,
+    "costTodayUsd": 9313.38
   },
   "rate": {
-    "tokensPerSecond": 149152.3,
-    "usdPerSecond": 0.153441,
-    "inputTokensPerSecond": 148080.1,
-    "outputTokensPerSecond": 1072.2
+    "tokensPerSecond": 255963.6,
+    "usdPerSecond": 0.266064,
+    "inputTokensPerSecond": 253438.3,
+    "outputTokensPerSecond": 2525.2
   },
   "series": [
-    {
-      "time": 1797625893,
-      "value": 1161667.8
-    },
     {
       "time": 1797626791,
       "value": 1146664.8
@@ -172,32 +168,54 @@
     {
       "time": 1797663751,
       "value": 149152.3
+    },
+    {
+      "time": 1797664607,
+      "value": 255963.6
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 89107.7,
-      "share": 0.5974
+      "tokensPerSecond": 214923.8,
+      "share": 0.8397
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 39435.8,
-      "share": 0.2644
+      "tokensPerSecond": 34067,
+      "share": 0.1331
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 20547.6,
-      "share": 0.1378
+      "tokensPerSecond": 6617.7,
+      "share": 0.0259
+    },
+    {
+      "model": "unknown",
+      "label": "Other models",
+      "tokensPerSecond": 125.6,
+      "share": 0.0005
+    },
+    {
+      "model": "claude-opus-4-7",
+      "label": "Other models",
+      "tokensPerSecond": 120.5,
+      "share": 0.0005
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 61.2,
-      "share": 0.0004
+      "tokensPerSecond": 65.3,
+      "share": 0.0003
+    },
+    {
+      "model": "claude-sonnet-5",
+      "label": "Other models",
+      "tokensPerSecond": 43.6,
+      "share": 0.0002
     }
   ]
 }
