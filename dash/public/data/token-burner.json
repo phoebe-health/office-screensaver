@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-22T15:02:40.376Z",
+  "updatedAt": "2026-12-22T15:18:10.006Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3087602323880,
-    "tokensToday": 27307512158,
-    "costTodayUsd": 28337.76
+    "tokensAllTime": 3089200565574,
+    "tokensToday": 28905753852,
+    "costTodayUsd": 30002.07
   },
   "rate": {
-    "tokensPerSecond": 1622618.8,
-    "usdPerSecond": 1.679759,
-    "inputTokensPerSecond": 1608333.6,
-    "outputTokensPerSecond": 14285.2
+    "tokensPerSecond": 1775824.1,
+    "usdPerSecond": 1.849237,
+    "inputTokensPerSecond": 1757470.8,
+    "outputTokensPerSecond": 18353.3
   },
   "series": [
-    {
-      "time": 1797916656,
-      "value": 284146
-    },
     {
       "time": 1797917516,
       "value": 185925
@@ -172,43 +168,53 @@
     {
       "time": 1797951760,
       "value": 1622618.8
+    },
+    {
+      "time": 1797952690,
+      "value": 1775824.1
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 681405.5,
-      "share": 0.4199
+      "tokensPerSecond": 828466,
+      "share": 0.4665
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 554294,
-      "share": 0.3416
+      "tokensPerSecond": 570820.7,
+      "share": 0.3214
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 382456.8,
-      "share": 0.2357
+      "tokensPerSecond": 369891.1,
+      "share": 0.2083
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 4215.1,
-      "share": 0.0026
+      "tokensPerSecond": 6415.8,
+      "share": 0.0036
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 186.9,
+      "share": 0.0001
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 246.8,
-      "share": 0.0002
+      "tokensPerSecond": 38.1,
+      "share": 0
     },
     {
       "model": "gemini-3.8-flash",
       "label": "Other models",
-      "tokensPerSecond": 0.6,
+      "tokensPerSecond": 5.5,
       "share": 0
     }
   ]
