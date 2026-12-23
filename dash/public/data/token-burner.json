@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-23T18:02:57.899Z",
+  "updatedAt": "2026-12-23T18:18:53.484Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3180330676388,
-    "tokensToday": 42377216808,
-    "costTodayUsd": 43978.3
+    "tokensAllTime": 3181903871349,
+    "tokensToday": 43950411769,
+    "costTodayUsd": 45614.41
   },
   "rate": {
-    "tokensPerSecond": 1612662.3,
-    "usdPerSecond": 1.676801,
-    "inputTokensPerSecond": 1596627.6,
-    "outputTokensPerSecond": 16034.6
+    "tokensPerSecond": 1747994.4,
+    "usdPerSecond": 1.817898,
+    "inputTokensPerSecond": 1730518.4,
+    "outputTokensPerSecond": 17476
   },
   "series": [
-    {
-      "time": 1798014010,
-      "value": 214813.5
-    },
     {
       "time": 1798014710,
       "value": 206274.8
@@ -172,37 +168,47 @@
     {
       "time": 1798048977,
       "value": 1612662.3
+    },
+    {
+      "time": 1798049933,
+      "value": 1747994.4
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 620671.7,
-      "share": 0.3849
+      "tokensPerSecond": 788603.7,
+      "share": 0.4511
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 558536.4,
-      "share": 0.3463
+      "tokensPerSecond": 545939.6,
+      "share": 0.3123
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 429586.8,
-      "share": 0.2664
+      "tokensPerSecond": 407286.2,
+      "share": 0.233
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 3865.6,
-      "share": 0.0024
+      "tokensPerSecond": 5969.4,
+      "share": 0.0034
+    },
+    {
+      "model": "claude-sonnet-5",
+      "label": "Other models",
+      "tokensPerSecond": 194.3,
+      "share": 0.0001
     },
     {
       "model": "gemini-3.8-flash",
       "label": "Other models",
-      "tokensPerSecond": 1.8,
+      "tokensPerSecond": 1.2,
       "share": 0
     }
   ]
