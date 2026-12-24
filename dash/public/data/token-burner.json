@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-24T13:31:48.716Z",
+  "updatedAt": "2026-12-24T13:46:13.414Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3228289822166,
-    "tokensToday": 20860076950,
-    "costTodayUsd": 21662.34
+    "tokensAllTime": 3228908323691,
+    "tokensToday": 21478578475,
+    "costTodayUsd": 22300.02
   },
   "rate": {
-    "tokensPerSecond": 629105.9,
-    "usdPerSecond": 0.658703,
-    "inputTokensPerSecond": 621706.8,
-    "outputTokensPerSecond": 7399.2
+    "tokensPerSecond": 687223.9,
+    "usdPerSecond": 0.708532,
+    "inputTokensPerSecond": 681896.9,
+    "outputTokensPerSecond": 5327
   },
   "series": [
-    {
-      "time": 1798083998,
-      "value": 437971.7
-    },
     {
       "time": 1798084988,
       "value": 317538.6
@@ -172,38 +168,48 @@
     {
       "time": 1798119108,
       "value": 629105.9
+    },
+    {
+      "time": 1798119973,
+      "value": 687223.9
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6-luna",
+      "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 257984.7,
-      "share": 0.4101
+      "tokensPerSecond": 252857.8,
+      "share": 0.3679
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 190146.9,
-      "share": 0.3022
+      "tokensPerSecond": 225373.6,
+      "share": 0.3279
     },
     {
-      "model": "gpt-5.6-terra",
+      "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 179796.6,
-      "share": 0.2858
+      "tokensPerSecond": 207105.8,
+      "share": 0.3014
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 1029.8,
-      "share": 0.0016
+      "tokensPerSecond": 1715,
+      "share": 0.0025
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 148,
+      "tokensPerSecond": 169.8,
       "share": 0.0002
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "label": "Other models",
+      "tokensPerSecond": 2,
+      "share": 0
     }
   ]
 }
