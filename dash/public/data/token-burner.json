@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-27T14:16:29.113Z",
+  "updatedAt": "2026-12-27T14:31:20.921Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3350886814932,
-    "tokensToday": 14063832913,
-    "costTodayUsd": 14586.52
+    "tokensAllTime": 3351398992081,
+    "tokensToday": 14576010062,
+    "costTodayUsd": 15118.63
   },
   "rate": {
-    "tokensPerSecond": 1085353.1,
-    "usdPerSecond": 1.128298,
-    "inputTokensPerSecond": 1074616.8,
-    "outputTokensPerSecond": 10736.3
+    "tokensPerSecond": 569085.7,
+    "usdPerSecond": 0.591237,
+    "inputTokensPerSecond": 563548,
+    "outputTokensPerSecond": 5537.7
   },
   "series": [
-    {
-      "time": 1798345917,
-      "value": 186244.7
-    },
     {
       "time": 1798346797,
       "value": 143770.5
@@ -172,44 +168,48 @@
     {
       "time": 1798380989,
       "value": 1085353.1
+    },
+    {
+      "time": 1798381880,
+      "value": 569085.7
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 648182.8,
-      "share": 0.5972
+      "tokensPerSecond": 264901.6,
+      "share": 0.4655
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 317123.6,
-      "share": 0.2922
+      "tokensPerSecond": 204166.9,
+      "share": 0.3588
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 117115,
-      "share": 0.1079
+      "tokensPerSecond": 98523.9,
+      "share": 0.1731
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 2737.8,
+      "tokensPerSecond": 1436.9,
       "share": 0.0025
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 115.6,
+      "tokensPerSecond": 53.2,
       "share": 0.0001
     },
     {
       "model": "gemini-3.8-flash",
       "label": "Other models",
-      "tokensPerSecond": 78.3,
-      "share": 0.0001
+      "tokensPerSecond": 3.2,
+      "share": 0
     }
   ]
 }
