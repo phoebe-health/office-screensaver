@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-30T02:20:37.021Z",
+  "updatedAt": "2026-12-30T02:32:23.641Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3515971102696,
-    "tokensToday": 5616382003,
-    "costTodayUsd": 5831.81
+    "tokensAllTime": 3516291459902,
+    "tokensToday": 5936739209,
+    "costTodayUsd": 6164.06
   },
   "rate": {
-    "tokensPerSecond": 606922.4,
-    "usdPerSecond": 0.631277,
-    "inputTokensPerSecond": 600833.8,
-    "outputTokensPerSecond": 6088.6
+    "tokensPerSecond": 355952.5,
+    "usdPerSecond": 0.369166,
+    "inputTokensPerSecond": 352649.2,
+    "outputTokensPerSecond": 3303.3
   },
   "series": [
-    {
-      "time": 1798561071,
-      "value": 1677113.8
-    },
     {
       "time": 1798561896,
       "value": 1480823.1
@@ -172,38 +168,48 @@
     {
       "time": 1798597237,
       "value": 606922.4
+    },
+    {
+      "time": 1798597943,
+      "value": 355952.5
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 378795.9,
-      "share": 0.6241
+      "tokensPerSecond": 190465.4,
+      "share": 0.5351
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 170228.1,
-      "share": 0.2805
+      "tokensPerSecond": 112856.2,
+      "share": 0.3171
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 56900.9,
-      "share": 0.0938
+      "tokensPerSecond": 51375.5,
+      "share": 0.1443
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 955.5,
-      "share": 0.0016
+      "tokensPerSecond": 840.1,
+      "share": 0.0024
     },
     {
-      "model": "claude-sonnet-5",
+      "model": "claude-sonnet-5-5",
       "label": "Other models",
-      "tokensPerSecond": 42,
-      "share": 0.0001
+      "tokensPerSecond": 415.2,
+      "share": 0.0012
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "label": "Other models",
+      "tokensPerSecond": 0,
+      "share": 0
     }
   ]
 }
