@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-31T21:16:21.366Z",
+  "updatedAt": "2026-12-31T21:31:35.883Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3629969796182,
-    "tokensToday": 51971295782,
-    "costTodayUsd": 54002.63
+    "tokensAllTime": 3630807433762,
+    "tokensToday": 52808933362,
+    "costTodayUsd": 54877.39
   },
   "rate": {
-    "tokensPerSecond": 1109926.5,
-    "usdPerSecond": 1.159407,
-    "inputTokensPerSecond": 1097556.3,
-    "outputTokensPerSecond": 12370.2
+    "tokensPerSecond": 930708.4,
+    "usdPerSecond": 0.971953,
+    "inputTokensPerSecond": 920397.3,
+    "outputTokensPerSecond": 10311.1
   },
   "series": [
-    {
-      "time": 1798716688,
-      "value": 200336.4
-    },
     {
       "time": 1798717584,
       "value": 202489.3
@@ -172,38 +168,48 @@
     {
       "time": 1798751781,
       "value": 1109926.5
+    },
+    {
+      "time": 1798752695,
+      "value": 930708.4
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 627638.5,
-      "share": 0.5655
+      "tokensPerSecond": 574793.2,
+      "share": 0.6176
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 269347,
-      "share": 0.2427
+      "tokensPerSecond": 183294.2,
+      "share": 0.1969
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 209649.5,
-      "share": 0.1889
+      "tokensPerSecond": 171023.2,
+      "share": 0.1838
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 3163.3,
-      "share": 0.0028
+      "tokensPerSecond": 1495.1,
+      "share": 0.0016
+    },
+    {
+      "model": "claude-sonnet-5",
+      "label": "Other models",
+      "tokensPerSecond": 101.5,
+      "share": 0.0001
     },
     {
       "model": "gemini-3.8-flash",
       "label": "Other models",
-      "tokensPerSecond": 128.1,
-      "share": 0.0001
+      "tokensPerSecond": 1.2,
+      "share": 0
     }
   ]
 }
