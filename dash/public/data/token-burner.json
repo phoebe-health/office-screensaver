@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2027-01-02T16:31:27.812Z",
+  "updatedAt": "2027-01-02T16:46:24.454Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3695308941197,
-    "tokensToday": 20273475031,
-    "costTodayUsd": 21074.96
+    "tokensAllTime": 3695890459417,
+    "tokensToday": 20854993251,
+    "costTodayUsd": 21677.5
   },
   "rate": {
-    "tokensPerSecond": 475056.1,
-    "usdPerSecond": 0.492576,
-    "inputTokensPerSecond": 470676.2,
-    "outputTokensPerSecond": 4380
+    "tokensPerSecond": 646131.4,
+    "usdPerSecond": 0.669483,
+    "inputTokensPerSecond": 640293.4,
+    "outputTokensPerSecond": 5838
   },
   "series": [
-    {
-      "time": 1798872410,
-      "value": 141465.6
-    },
     {
       "time": 1798873356,
       "value": 86600.9
@@ -172,38 +168,48 @@
     {
       "time": 1798907487,
       "value": 475056.1
+    },
+    {
+      "time": 1798908384,
+      "value": 646131.4
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 209005.7,
-      "share": 0.44
+      "tokensPerSecond": 333755.7,
+      "share": 0.5165
     },
     {
       "model": "gpt-6.1-terra",
       "label": "Other models",
-      "tokensPerSecond": 177103.1,
-      "share": 0.3728
+      "tokensPerSecond": 208211.3,
+      "share": 0.3222
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 87876.5,
-      "share": 0.185
+      "tokensPerSecond": 102922.4,
+      "share": 0.1593
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 1014.5,
-      "share": 0.0021
+      "tokensPerSecond": 1123.3,
+      "share": 0.0017
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 56.5,
-      "share": 0.0001
+      "tokensPerSecond": 112.6,
+      "share": 0.0002
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "label": "Other models",
+      "tokensPerSecond": 5.9,
+      "share": 0
     }
   ]
 }
