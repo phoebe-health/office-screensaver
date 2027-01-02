@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2027-01-02T07:02:36.475Z",
+  "updatedAt": "2027-01-02T07:16:43.102Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3681804563676,
-    "tokensToday": 6769097510,
-    "costTodayUsd": 7022.19
+    "tokensAllTime": 3682002747181,
+    "tokensToday": 6967281015,
+    "costTodayUsd": 7227.52
   },
   "rate": {
-    "tokensPerSecond": 86600.9,
-    "usdPerSecond": 0.088834,
-    "inputTokensPerSecond": 86042.5,
-    "outputTokensPerSecond": 558.4
+    "tokensPerSecond": 220203.9,
+    "usdPerSecond": 0.228149,
+    "inputTokensPerSecond": 218217.6,
+    "outputTokensPerSecond": 1986.3
   },
   "series": [
-    {
-      "time": 1798837334,
-      "value": 492968.3
-    },
     {
       "time": 1798838199,
       "value": 713988.2
@@ -172,32 +168,54 @@
     {
       "time": 1798873356,
       "value": 86600.9
+    },
+    {
+      "time": 1798874203,
+      "value": 220203.9
     }
   ],
   "byModel": [
     {
-      "model": "gpt-6.1-terra",
-      "label": "Other models",
-      "tokensPerSecond": 53619.6,
-      "share": 0.6192
-    },
-    {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 26073.1,
-      "share": 0.3011
+      "tokensPerSecond": 194753,
+      "share": 0.8844
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "label": "Other models",
+      "tokensPerSecond": 14766.4,
+      "share": 0.0671
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 6885.5,
-      "share": 0.0795
+      "tokensPerSecond": 10565.4,
+      "share": 0.048
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 22.6,
+      "tokensPerSecond": 70.1,
       "share": 0.0003
+    },
+    {
+      "model": "claude-sonnet-5",
+      "label": "Other models",
+      "tokensPerSecond": 49,
+      "share": 0.0002
+    },
+    {
+      "model": "unknown",
+      "label": "Other models",
+      "tokensPerSecond": 0,
+      "share": 0
+    },
+    {
+      "model": "claude-opus-4-7",
+      "label": "Other models",
+      "tokensPerSecond": 0,
+      "share": 0
     }
   ]
 }
