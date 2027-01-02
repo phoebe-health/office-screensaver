@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2027-01-02T17:31:20.016Z",
+  "updatedAt": "2027-01-02T17:46:27.951Z",
   "windowSeconds": 900,
   "totals": {
-    "tokensAllTime": 3697718153678,
-    "tokensToday": 22682687512,
-    "costTodayUsd": 23578.31
+    "tokensAllTime": 3698299140594,
+    "tokensToday": 23263674428,
+    "costTodayUsd": 24184.59
   },
   "rate": {
-    "tokensPerSecond": 532564.9,
-    "usdPerSecond": 0.555353,
-    "inputTokensPerSecond": 526867.9,
-    "outputTokensPerSecond": 5697
+    "tokensPerSecond": 645541,
+    "usdPerSecond": 0.673648,
+    "inputTokensPerSecond": 638514.4,
+    "outputTokensPerSecond": 7026.7
   },
   "series": [
-    {
-      "time": 1798875984,
-      "value": 82304.3
-    },
     {
       "time": 1798876982,
       "value": 72200.2
@@ -172,38 +168,48 @@
     {
       "time": 1798911080,
       "value": 532564.9
+    },
+    {
+      "time": 1798911987,
+      "value": 645541
     }
   ],
   "byModel": [
     {
       "model": "gpt-6-luna",
       "label": "Other models",
-      "tokensPerSecond": 309350.5,
-      "share": 0.5809
-    },
-    {
-      "model": "gpt-6.1-terra",
-      "label": "Other models",
-      "tokensPerSecond": 116477.3,
-      "share": 0.2187
+      "tokensPerSecond": 359610.8,
+      "share": 0.5571
     },
     {
       "model": "gpt-5.6-terra",
       "label": "Other models",
-      "tokensPerSecond": 105177.1,
-      "share": 0.1975
+      "tokensPerSecond": 142715.1,
+      "share": 0.2211
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "label": "Other models",
+      "tokensPerSecond": 141388.8,
+      "share": 0.219
     },
     {
       "model": "gpt-5.6-luna",
       "label": "Other models",
-      "tokensPerSecond": 1467.1,
+      "tokensPerSecond": 1780.1,
       "share": 0.0028
     },
     {
       "model": "claude-sonnet-5",
       "label": "Other models",
-      "tokensPerSecond": 92.9,
-      "share": 0.0002
+      "tokensPerSecond": 45.6,
+      "share": 0.0001
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "label": "Other models",
+      "tokensPerSecond": 0.6,
+      "share": 0
     }
   ]
 }
